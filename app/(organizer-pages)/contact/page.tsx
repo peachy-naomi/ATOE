@@ -143,7 +143,8 @@ export default function ContactPage() {
                   size={14}
                   className="group-hover:translate-x-1 transition-transform duration-200"
                 />
-              </a>
+                error here
+              {/* </a> */}
             </div>
           </BlurFade>
 
